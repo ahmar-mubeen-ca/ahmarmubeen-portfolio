@@ -230,6 +230,48 @@
     .award-sub { font-size: 12px; color: var(--muted); margin-top: 2px; }
     .patent-entry + .patent-entry { margin-top: 10px; padding-top: 10px; border-top: 0.5px solid var(--border); }
 
+    /* ── EXECUTIVE IMPACT ── */
+    .impact-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1px;
+      border: 0.5px solid var(--border);
+      background: var(--border);
+    }
+    .impact-card {
+      min-height: 170px;
+      padding: 1.75rem;
+      background: var(--card-bg);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .impact-value {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(30px, 4vw, 48px);
+      font-weight: 700;
+      line-height: 1;
+      color: var(--accent);
+      margin-bottom: 1rem;
+    }
+    .impact-label {
+      font-size: 14px;
+      color: var(--white);
+      font-weight: 500;
+    }
+    .impact-note {
+      font-size: 11px;
+      color: var(--muted);
+      margin-top: 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    .impact-summary {
+      max-width: 760px;
+      color: rgba(245,243,238,0.75);
+      margin: -1.5rem 0 2.5rem;
+    }
+
     /* ── SKILLS ── */
     .skills-grid {
       display: grid;
@@ -445,6 +487,7 @@
       section { padding: 3.5rem 1.5rem; }
       .about-grid,
       .contact-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+      .impact-grid { grid-template-columns: 1fr; }
       .exp-item { grid-template-columns: 1fr; gap: 0.5rem; }
       footer { padding: 1.5rem; flex-direction: column; gap: 8px; text-align: center; }
     }
@@ -457,6 +500,7 @@
     <span class="nav-name">Ahmar Mubeen</span>
     <ul class="nav-links">
       <li><a href="#about">About</a></li>
+      <li><a href="#impact">Impact</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#projects">Projects</a></li>
@@ -512,10 +556,10 @@
             At <strong>Citigroup</strong>, I lead the Digital Engineering organization for Citi Retail Services — responsible for the Fusion Digital Platform serving 70M+ credit card accounts across 30+ iconic brands including Best Buy, Macy's, The Home Depot, and ExxonMobil.
           </p>
           <p>
-            I'm passionate about <strong>AI-driven engineering productivity</strong>, cloud-native architecture, and building high-performing global engineering teams that deliver measurable business outcomes.
+            My leadership differentiator is the ability to <strong>bridge business and technology</strong>: translating strategic priorities into scalable customer experiences, strengthening operational resilience, and creating high-performing organizations that deliver measurable outcomes.
           </p>
           <div class="highlight-box">
-            <p>"Trusted advisor to C-suite executives — translating complex technology strategy into tangible business results across regulated financial environments."</p>
+            <p>"A trusted executive who combines strategic vision, disciplined execution, collaborative influence, and genuine investment in developing people."</p>
           </div>
         </div>
       </div>
@@ -573,6 +617,59 @@
               <div class="award-sub">Texas Tech University · 1996</div>
             </div>
           </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXECUTIVE IMPACT -->
+  <section id="impact">
+    <div class="section-eyebrow">2026 executive impact</div>
+    <h2 class="section-title">Business outcomes.<br>Engineering scale.</h2>
+    <p class="impact-summary">
+      I led Digital Engineering across Citi Retail Services while balancing business growth, platform transformation, financial stewardship, operational resilience, and AI-enabled engineering.
+    </p>
+    <div class="impact-grid fade-in">
+      <div class="impact-card">
+        <div class="impact-value">$67M+</div>
+        <div>
+          <div class="impact-label">Digitization savings delivered</div>
+          <div class="impact-note">Reported through July 2026</div>
+        </div>
+      </div>
+      <div class="impact-card">
+        <div class="impact-value">1.35M</div>
+        <div>
+          <div class="impact-label">Digital accounts acquired</div>
+          <div class="impact-note">Through October 2026</div>
+        </div>
+      </div>
+      <div class="impact-card">
+        <div class="impact-value">~24M</div>
+        <div>
+          <div class="impact-label">Customer logins supported monthly</div>
+          <div class="impact-note">Enterprise scale</div>
+        </div>
+      </div>
+      <div class="impact-card">
+        <div class="impact-value">$130M</div>
+        <div>
+          <div class="impact-label">Projected five-year revenue opportunity</div>
+          <div class="impact-note">Best Buy and Home Depot initiatives</div>
+        </div>
+      </div>
+      <div class="impact-card">
+        <div class="impact-value">$104M</div>
+        <div>
+          <div class="impact-label">Projected incremental sales opportunity</div>
+          <div class="impact-note">Redesigned Offers experience</div>
+        </div>
+      </div>
+      <div class="impact-card">
+        <div class="impact-value">$361M+</div>
+        <div>
+          <div class="impact-label">Projected annual cost avoidance</div>
+          <div class="impact-note">Good Faith Payment enhancements</div>
         </div>
       </div>
     </div>
@@ -663,14 +760,14 @@
           <div class="exp-location">Dallas, TX</div>
         </div>
         <div class="exp-content">
-          <div class="exp-title">Director, Digital Engineering</div>
+          <div class="exp-title">Managing Director, Digital Engineering</div>
           <div class="exp-desc">Head of Engineering for Citi Retail Services Technology — accountable for digital online banking products across North America, supporting ~70M customer credit card accounts for 30+ iconic brands.</div>
           <ul class="exp-bullets">
-            <li>Built and scaled a global engineering org of 300+ engineers across 30+ scrum teams with ~$40M annual budget</li>
-            <li>Modernized legacy monoliths into 200+ microservices and 1,100+ APIs on Angular, Spring Boot, OpenShift &amp; Apigee</li>
-            <li>Drove ~25% YoY growth in digital adoption and reduced deployment cycles by ~70%</li>
-            <li>Achieved 99.95%+ platform availability with fewer than 25 annual P1 incidents</li>
-            <li>Championed AI-assisted engineering (GitHub Copilot, Devin.AI) delivering up to 30% productivity gains</li>
+            <li>Delivered $67M+ in digitization savings, 1.35M digital account acquisitions, and expansion of partner-hosted acquisition journeys</li>
+            <li>Completed Fusion modernization, 100% Fusion microservices containerization, and migration of 186 repositories to GitHub</li>
+            <li>Scaled GitHub Copilot to 92%+ adoption and enabled 100% of engineering teams with Devin</li>
+            <li>Strengthened resilience through Cloud@Citi, OpenShift, observability, automated security controls, and legacy platform retirement</li>
+            <li>Built trusted cross-functional partnerships and sustained execution through leadership transitions and critical production incidents</li>
           </ul>
         </div>
       </div>
