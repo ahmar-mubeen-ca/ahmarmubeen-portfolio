@@ -271,6 +271,46 @@
       color: rgba(245,243,238,0.75);
       margin: -1.5rem 0 2.5rem;
     }
+    .leadership-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 1px;
+      border: 0.5px solid var(--border);
+      background: var(--border);
+      margin-bottom: 2.5rem;
+    }
+    .leadership-card {
+      min-height: 190px;
+      padding: 1.5rem;
+      background: var(--card-bg);
+    }
+    .leadership-num {
+      font-family: 'Syne', sans-serif;
+      font-size: 12px;
+      color: var(--accent);
+      margin-bottom: 1.25rem;
+    }
+    .leadership-title {
+      font-family: 'Syne', sans-serif;
+      font-size: 15px;
+      line-height: 1.35;
+      color: var(--white);
+      margin-bottom: 0.75rem;
+    }
+    .leadership-desc {
+      font-size: 12px;
+      line-height: 1.7;
+      color: var(--muted);
+    }
+    .leadership-quote {
+      max-width: 820px;
+      border-left: 2px solid var(--accent);
+      padding: 0.25rem 0 0.25rem 1.5rem;
+      color: rgba(245,243,238,0.82);
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(18px, 2.2vw, 28px);
+      line-height: 1.5;
+    }
 
     /* ── SKILLS ── */
     .skills-grid {
@@ -488,6 +528,7 @@
       .about-grid,
       .contact-grid { grid-template-columns: 1fr; gap: 2.5rem; }
       .impact-grid { grid-template-columns: 1fr; }
+      .leadership-grid { grid-template-columns: 1fr; }
       .exp-item { grid-template-columns: 1fr; gap: 0.5rem; }
       footer { padding: 1.5rem; flex-direction: column; gap: 8px; text-align: center; }
     }
@@ -501,6 +542,7 @@
     <ul class="nav-links">
       <li><a href="#about">About</a></li>
       <li><a href="#impact">Impact</a></li>
+      <li><a href="#leadership">Leadership</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#projects">Projects</a></li>
@@ -675,6 +717,45 @@
     </div>
   </section>
 
+  <!-- LEADERSHIP -->
+  <section id="leadership">
+    <div class="section-eyebrow">Leadership profile</div>
+    <h2 class="section-title">How I lead.<br>How leaders experience me.</h2>
+    <p class="impact-summary">
+      Feedback from business partners, technology peers, direct reports, and cross-functional leaders consistently describes a trusted executive who bridges strategy and execution, creates clarity under pressure, and develops people as strongly as he delivers results.
+    </p>
+    <div class="leadership-grid fade-in">
+      <div class="leadership-card">
+        <div class="leadership-num">01</div>
+        <div class="leadership-title">Strategic business &amp; technology leadership</div>
+        <div class="leadership-desc">Connects business priorities, customer outcomes, engineering depth, and practical execution.</div>
+      </div>
+      <div class="leadership-card">
+        <div class="leadership-num">02</div>
+        <div class="leadership-title">Execution excellence &amp; accountability</div>
+        <div class="leadership-desc">Creates clear expectations and predictable delivery while maintaining high standards.</div>
+      </div>
+      <div class="leadership-card">
+        <div class="leadership-num">03</div>
+        <div class="leadership-title">Collaborative influence</div>
+        <div class="leadership-desc">Builds trusted partnerships, aligns diverse stakeholders, and delivers across boundaries.</div>
+      </div>
+      <div class="leadership-card">
+        <div class="leadership-num">04</div>
+        <div class="leadership-title">Resilient transformation</div>
+        <div class="leadership-desc">Leads modernization and innovation while staying calm and decisive through complexity.</div>
+      </div>
+      <div class="leadership-card">
+        <div class="leadership-num">05</div>
+        <div class="leadership-title">People development &amp; empowerment</div>
+        <div class="leadership-desc">Invests in mentoring, trust, growth opportunities, and future leaders.</div>
+      </div>
+    </div>
+    <blockquote class="leadership-quote">
+      “In moments of crisis, there is no one I would rather have in the trenches with us.”
+    </blockquote>
+  </section>
+
   <!-- SKILLS -->
   <section id="skills">
     <div class="section-eyebrow">Core competencies</div>
@@ -760,7 +841,7 @@
           <div class="exp-location">Dallas, TX</div>
         </div>
         <div class="exp-content">
-          <div class="exp-title">Managing Director, Digital Engineering</div>
+          <div class="exp-title">Director, Digital Engineering</div>
           <div class="exp-desc">Head of Engineering for Citi Retail Services Technology — accountable for digital online banking products across North America, supporting ~70M customer credit card accounts for 30+ iconic brands.</div>
           <ul class="exp-bullets">
             <li>Delivered $67M+ in digitization savings, 1.35M digital account acquisitions, and expansion of partner-hosted acquisition journeys</li>
